@@ -1,0 +1,1088 @@
+[
+  {
+    "slideId": "s01",
+    "idx": 1,
+    "text": "Financial Modeling Professional Certificate Day 1 Instructor: Richard M. Levine, CFA Instructor: Richard M. Levine , CFA",
+    "notes": ""
+  },
+  {
+    "slideId": "s02",
+    "idx": 1,
+    "text": "2 Module 1 Introduction and Course Overview",
+    "notes": ""
+  },
+  {
+    "slideId": "s03",
+    "idx": 1,
+    "text": "Welcome to Financial Modeling Professional Certificate! It is expected that students have an existing grounding in Accounting, Finance and Excel. Today we will review key fundamentals in the following topics: Accounting: the language in which financial results are presented. Finance Theory: the intellectual framework upon which analyses rely. Excel: the tool most financial analysts use and the class will utilize. 3 Introduction Accounting : the language in which financial results are presented. Finance Theory : the intellectual framework upon which analyses rely.",
+    "notes": ""
+  },
+  {
+    "slideId": "s03",
+    "idx": 2,
+    "text": "Excel : the tool most financial analysts use and the class will utilize.",
+    "notes": ""
+  },
+  {
+    "slideId": "s04",
+    "idx": 1,
+    "text": "Meet Your Instructor: Richard M. Levine, CFA Brief Bio Trainer with NYIF since 2008, full-time trainer and consultant since 2000 Structured, marketed and advised clients on derivative strategies involving ABS, MBS, CMBS, debt and equity capital markets for PaineWebber, DLJ, Ernst & Young and KPMG Adjunct Professor, NYU Stern School of Business CFA Institute: Charterholder, Council of Examiners, Certificate in ESG Investing Education MBA, NYU Stern School of Business BS, Systems Engineering, University of Virginia 4",
+    "notes": ""
+  },
+  {
+    "slideId": "s05",
+    "idx": 1,
+    "text": "Modeling Definition: “A simplified (often mathematical) description of a system to assist calculations and predictions.” Financial Modeling Definition: Computer programming using Excel and Accounting to evaluate financial results for the purposes of valuation, ratio and covenant analysis, scenario testing, and other performance assessments. Class to cover: Accounting, Finance and Excel basics. Modeling rules of thumb. Modeling structures and types, including examples and exercises. Summary of various valuation methodologies, including determination and estimates of components of valuation.",
+    "notes": ""
+  },
+  {
+    "slideId": "s05",
+    "idx": 2,
+    "text": "Summary of performance assessment methodologies. 5 Financial Modeling Modeling Definition : “A simplified (often mathematical) description of a system to assist calculations and predictions.” Financial Modeling Definition : Computer programming using Excel and Accounting to evaluate financial results for the purposes of valuation, ratio and covenant analysis, scenario testing, and other performance assessments. Class to cover :",
+    "notes": ""
+  },
+  {
+    "slideId": "s06",
+    "idx": 1,
+    "text": "6 Project versus Company. US GAAP versus International versus Other. Industry: Operating company versus FIG versus Real Estate versus Other. Accrual versus Cash models. Top-down versus Bottom-up. Time frame: Annual versus Monthly versus Weekly versus Daily. Scenarios: Promised versus Expected versus Best Case versus Worst Case. Use: valuation, budgeting, fund raising, cash flows, other. Classification of Models – Focus of Class",
+    "notes": ""
+  },
+  {
+    "slideId": "s07",
+    "idx": 1,
+    "text": "7 Financial Modeling Excel is our tool to create and link our data, analyses and projections Financials Projections Analysis and Results Accounting Finance Business Judgement",
+    "notes": ""
+  },
+  {
+    "slideId": "s08",
+    "idx": 1,
+    "text": "Day 1: Foundations of Financial Modeling Introduction and Course Overview Accounting Fundamentals Foundational Finance Topics Financial Modeling Using Excel 1 2 3 4 8",
+    "notes": ""
+  },
+  {
+    "slideId": "s09",
+    "idx": 1,
+    "text": "Day 2: Valuation Methods and Models I A Little More Excel Overview of Valuation Methods and Models Accrual Accounting Valuation Relative Valuation: Comparables & Multiples 1 2 3 4 9 Relative Valuation: Comparables & Multiples",
+    "notes": ""
+  },
+  {
+    "slideId": "s10",
+    "idx": 1,
+    "text": "Day 3: Valuation Methods & Models II Understanding the Capital Asset Pricing Model (CAPM) 1 2 3 4 10 Fundamental Valuation: Discounted Cash Flow (DCF) Analysis Building a 3-Statement Model Case Studies and Examples",
+    "notes": ""
+  },
+  {
+    "slideId": "s11",
+    "idx": 1,
+    "text": "Day 4: A Closer Look at Forecasting and Sensitivity Analysis Sensitivity Analysis and Scenarios 1 2 3 4 11 Debt Pricing and Modeling Modeling Fixed Assets, Depreciation, and Deferred Taxes Introduction to Option Pricing Models",
+    "notes": ""
+  },
+  {
+    "slideId": "s12",
+    "idx": 1,
+    "text": "Day 5: Special Topics in Modeling, Final Project Overview of M&A Modeling Mergers & Acquisitions Final Project: Modeling a Company and Valuation Course Review and Final Thoughts 1 2 3 4 12",
+    "notes": ""
+  },
+  {
+    "slideId": "s13",
+    "idx": 1,
+    "text": "13 Module 2 Accounting Fundamentals",
+    "notes": ""
+  },
+  {
+    "slideId": "s14",
+    "idx": 1,
+    "text": "Slide 14 Cash Accounting: simply record revenue / income when cash flows in and record costs / expenses when cash goes out of the business. Used generally by smaller companies. Accrual Accounting was created to solve the issues with cash accounting. Under accrual accounting, the company ties revenue and expenses to economic activity. U.S. Generally Accepted Accounting Principles (GAAP): Rules that guide the preparation and presentation of financials in the US.",
+    "notes": ""
+  },
+  {
+    "slideId": "s14",
+    "idx": 2,
+    "text": "International Financial Reporting Standards (IFRS): Principles that guide the preparation and presentation of financials in 120+ countries worldwide 14 Accounting Overview Cash Accounting : simply record revenue / income when cash flows in and record costs / expenses when cash goes out of the business. Used generally by smaller companies. Accrual Accounting was created to solve the issues with cash accounting. Under accrual accounting, the company ties revenue and expenses to economic activity. U.S.",
+    "notes": ""
+  },
+  {
+    "slideId": "s14",
+    "idx": 3,
+    "text": "Generally Accepted Accounting Principles (GAAP) : Rules that guide the preparation and presentation of financials in the US. International Financial Reporting Standards (IFRS) : Principles that guide the preparation and presentation of financials in 120+ countries worldwide",
+    "notes": ""
+  },
+  {
+    "slideId": "s15",
+    "idx": 1,
+    "text": "Quality of Earnings",
+    "notes": ""
+  },
+  {
+    "slideId": "s16",
+    "idx": 1,
+    "text": "Cash vs Accrual Accounting CASH Sales Labor Cost Equipment Cost Operating Cash Flow Period 1 $1000 $200 $450 $350 Period 2 $0 $800 Period 3 Total $3000 $600 $1950 ACCRUAL Earnings $150 $650",
+    "notes": ""
+  },
+  {
+    "slideId": "s17",
+    "idx": 1,
+    "text": "Income Statement (also called Profit & Loss Statement or P&L) The cash or economic (for accrual accounting) activity of the business. Records revenues and expenses during the period(s) presented. In modeling, this is often presented first. Balance Sheet What the business owns and how it was financed to generate its economic activity. Records asset, liabilities and equity at the end of the period. In GAAP statements, this is usually presented first. Cash Flow Statement (presented in one of two ways) Shows cash flows because business didn’t use cash accounting.",
+    "notes": ""
+  },
+  {
+    "slideId": "s17",
+    "idx": 2,
+    "text": "Both presentations represent what happens to cash during the period. 17 The 3 Financial Statements Income Statement (also called Profit & Loss Statement or P&L) Records revenues and expenses during the period(s) presented. Records asset, liabilities and equity at the end of the period. Cash Flow Statement (presented in one of two ways) Both presentations represent what happens to cash the period.",
+    "notes": ""
+  },
+  {
+    "slideId": "s18",
+    "idx": 1,
+    "text": "Revenue - Cost of sales (COS), including COS related D&A = Gross Profit - Administrative expenses (SGA), including OE related D&A - Other operating expense, including OE related D&A = Operating Income or EBIT (Earnings before Interest & Taxes) + Interest income - Interest expense = Profit before taxes - Taxes = Profit after taxes / Net Income - Preferred stock dividends = Net profit to common shareholders 18 Simple Income Statement – GAAP",
+    "notes": ""
+  },
+  {
+    "slideId": "s19",
+    "idx": 1,
+    "text": "Slide 19 Revenue: generated by the company’s activities; can be cash or accounts receivable generated by the business. Revenue is recognized when it is earned. Cost of Goods Sold (CGS or COGS) / Cost of Services: the costs directly associated with providing the company’s goods or services; generally match the expense to revenue that expense helped create. There are also some period costs. Operating Expenses: Overhead. The general costs associated with running the business. If the costs are not directly tied to the provision of the product / service, they appear here.",
+    "notes": ""
+  },
+  {
+    "slideId": "s19",
+    "idx": 2,
+    "text": "Most often period expenses but may be some variable expenses such as sales commissions. Differences between the cash flow and recognition of the revenue / expense are reflected on the balance sheet and statement of cash flows. 19 Selected Accrual Accounting Terms Revenue : generated by the company’s activities; can be cash or accounts receivable generated by the business. Revenue is recognized when it is earned.",
+    "notes": ""
+  },
+  {
+    "slideId": "s19",
+    "idx": 3,
+    "text": "Cost of Goods Sold (CGS or COGS) / Cost of Services: the costs directly associated with providing the company’s goods or services; generally match the expense to revenue that expense helped create. There are also some period costs. Operating Expenses: Overhead. The general costs associated with running the business. If the costs are not directly tied to the provision of the product / service, they appear here. Most often period expenses but may be some variable expenses such as sales commissions.",
+    "notes": ""
+  },
+  {
+    "slideId": "s20",
+    "idx": 1,
+    "text": "Slide 20 EBIT: Earnings Before Interest and Taxes (generally equal to Operating Income or “OI”). OI is the GAAP measurement, but EBIT is a finance term often used for financial analyses and modeling. EBITDA: Earnings Before Interest, Taxes, Depreciation and Amortization; often also excludes other non-cash charges such as the value of options awarded to employees. This is not a GAAP measurement but is often used in financial analyses and modeling. Profit margin: the proportion of each sales dollar that filters down to income, defined as net income divided by revenue.",
+    "notes": ""
+  },
+  {
+    "slideId": "s20",
+    "idx": 2,
+    "text": "Earnings per share (EPS): the earnings of the company divided by the average number of common shares outstanding. 20 Selected Accounting Terms:Income Statement EBIT : Earnings Before Interest and Taxes (generally equal to Operating Income or “OI”). OI is the GAAP measurement, but EBIT is a finance term often used for financial analyses and modeling. EBITDA : Earnings Before Interest, Taxes, Depreciation and Amortization; often also excludes other non-cash charges such as the value of options awarded to employees.",
+    "notes": ""
+  },
+  {
+    "slideId": "s20",
+    "idx": 3,
+    "text": "This is not a GAAP measurement but is often used in financial analyses and modeling. Profit margin : the proportion of each sales dollar that filters down to income, defined as net income divided by revenue. Earnings per share (EPS): the earnings of the company divided by the average number of common shares outstanding. Selected Accounting Terms: Income Statement",
+    "notes": ""
+  },
+  {
+    "slideId": "s21",
+    "idx": 1,
+    "text": "Margin formula: Period Margin % * Period Revenue Operating Profit margin is 8.6% and revenue is 672Operating Profit = 8.6% * 672 = 57.8 To calculate percent margin: Profit Measure/Revenue Net income = 45.3 Revenue = 512 Net margin = 45.3/512 = 8.8% 21 Margin Formulas Operating Profit margin is 8.6% and revenue is 672 Operating Profit = 8.6% * 672 = 57.8",
+    "notes": ""
+  },
+  {
+    "slideId": "s22",
+    "idx": 1,
+    "text": "Growth formula: Prior year * (1 + This year’s growth %) Prior year = 1,200, growth is 8% This year = 1,200 * (1 + 0.08) = 1,296 To calculate percent growth: [This year’s value/Last year’s] – 1 2020 = 768 2021 = 812 Growth = (812/768) – 1 = 5.7% 22 Growth Formulas",
+    "notes": ""
+  },
+  {
+    "slideId": "s23",
+    "idx": 1,
+    "text": "Slide 23 If you want to calculate the annual growth rate for multiple periods, otherwise known as the Compound Annual Growth Rate (CAGR) %:(End value/Start value)^(1/No of years between Start and End*) – 1 2015 = 3452020 = 784CAGR = (784/345)^(1/5) – 1 = 17.8% * 2020-2015 = 5, or count the number of gaps between columns 23 Compound Annual Growth Rate If you want to calculate the annual growth rate for multiple periods, otherwise known as the Compound Annual Growth Rate (CAGR) %: (End value/Start value)^(1/No of years between Start and End*) – 1 2015 = 345 2020 = 784 CAGR = (784/345)^(1/5) – 1 = 17.8%",
+    "notes": ""
+  },
+  {
+    "slideId": "s24",
+    "idx": 1,
+    "text": "Slide 24 Real results have been adjusted for inflation. Nominal results have not been adjusted. A growth rate either is nominal (gn) or real (gr) with the difference because of inflation (gi). 24 Nominal versus Real Results Real results have been adjusted for inflation. Nominal results have not been adjusted. A growth rate either is nominal ( g n ) or real (g r ) with the difference because of inflation ( i ).",
+    "notes": ""
+  },
+  {
+    "slideId": "s25",
+    "idx": 1,
+    "text": "25 Balance Sheet – The Accounting Equation Balance Sheet shows what is owned, owed, invested, and earned. Total Assets = Total Liabilities + Shareholders’ Equity. Visually, the two sides are often presented with the same height. [What you have] is financed by [what you owe + what you own]. Cash comes in from the right; what you do with it shows up on the left.",
+    "notes": ""
+  },
+  {
+    "slideId": "s25",
+    "idx": 2,
+    "text": "This side shows what the cash has been used for This side shows where the cash comes from Assets(what you have) Liabilities(what you owe) Equity(what you invested and own) Assets (what you have) Liabilities (what you owe) Equity (what you invested and own)",
+    "notes": ""
+  },
+  {
+    "slideId": "s26",
+    "idx": 1,
+    "text": "Assets Cash & Cash Equivalents + Accounts receivable + Inventory + Other current assets = Current assets + Net property, plant & equipment (PPE) + Intangible assets + Other long-term assets = Total assets 26 Accounts in a Simple Balance Sheet Liabilities Short-term debt + Accounts payable + Other current liabilities = Current liabilities + Debt = Total liabilities Shareholders Equity + Accumulated profits = Capital and reserves = Total equity and liabilities Total Assets = Total Liabilities + Capital and Reserves = Total assets Total liabilities Capital and reserves",
+    "notes": ""
+  },
+  {
+    "slideId": "s27",
+    "idx": 1,
+    "text": "Slide 27 Working Capital (WC): current assets minus current liabilities associated with running a business but not its capital structure / financing or ownership. Current Assets (CA) : cash and assets expected to be converted into cash within one year. Accounts Receivable (AR): asset representing what was billed but not yet collected. Inventory: the value of products held for sale to customers. Prepaid Expenses: asset created by paying for a good or service (creating an expense) but not yet recognizing the expense on the income statement.",
+    "notes": ""
+  },
+  {
+    "slideId": "s27",
+    "idx": 2,
+    "text": "Current Liabilities (CL): liabilities to be paid within one year. Accounts Payable (AP): liabilities from vendors that have not been billed. Accrued Expenses (AE): liability created by recognizing an expense on the income statement without having paid or been billed for it; an accrual accounting line. 27 Selected Accounting Terms – Balance Sheet Working Capital (WC): current assets minus current liabilities associated with running a business but not its capital structure / financing or ownership. Current Assets (CA) : cash and assets expected to be converted into cash within one year.",
+    "notes": ""
+  },
+  {
+    "slideId": "s27",
+    "idx": 3,
+    "text": "Accounts Receivable (AR): asset representing what was billed but not yet collected. Inventory: the value of products held for sale to customers. Prepaid Expenses: asset created by paying for a good or service (creating an expense) but not yet recognizing the expense on the income statement. Current Liabilities (CL): liabilities to be paid within one year. Accounts Payable (AP): liabilities from vendors that have not been billed. Accrued Expenses (AE): liability created by recognizing an expense on the income statement without having paid or been billed for it; an accrual accounting line.",
+    "notes": ""
+  },
+  {
+    "slideId": "s28",
+    "idx": 1,
+    "text": "Long Term Assets Property, Plant & Equipment (PPE): long-lived assets whose useful life is expected to exceed one year. Depreciation: an income statement item; because long-lived assets are utilized over multiple years, the company creates this expense category to represent the periodic allocation of the cost of that long- term asset. Will appear under costs of good sold or operating expenses as appropriate. Accumulated Depreciation: the cumulative sum of depreciation expenses for long-lived assets still on the books; this is reflected on the balance sheet.",
+    "notes": ""
+  },
+  {
+    "slideId": "s28",
+    "idx": 2,
+    "text": "Net PPE: the gross value paid for long-lived assets less the accumulated depreciation. Intangible Assets: the non-physical equivalent to PPE such as patents or capitalized expenses Amortization / Accumulated Amortization: the equivalent terms to depreciation and accumulated depreciation respectively except as used for intangible assets; sometimes amortization is imprecisely used as a perfect synonym for depreciation. 28 Selected Accounting Terms – Balance Sheet Property, Plant & Equipment (PPE): long-lived assets whose useful life is expected to exceed one year.",
+    "notes": ""
+  },
+  {
+    "slideId": "s28",
+    "idx": 3,
+    "text": "Depreciation: an income statement item; because long-lived assets are utilized over multiple years, the company creates this expense category to represent the periodic allocation of the cost of that long- term asset. Will appear under costs of good sold or operating expenses as appropriate. Accumulated Depreciation: the cumulative sum of depreciation expenses for long-lived assets still on the books; this is reflected on the balance sheet. Net PPE: the gross value paid for long-lived assets less the accumulated depreciation.",
+    "notes": ""
+  },
+  {
+    "slideId": "s28",
+    "idx": 4,
+    "text": "Intangible Assets: the non-physical equivalent to PPE such as patents or capitalized expenses Amortization / Accumulated Amortization: the equivalent terms to depreciation and accumulated depreciation respectively except as used for intangible assets; sometimes amortization is imprecisely used as a perfect synonym for depreciation.",
+    "notes": ""
+  },
+  {
+    "slideId": "s29",
+    "idx": 1,
+    "text": "Shareholders Equity Book value: the value at which an item is reported in financial statements; synonym for total Shareholders Equity. Paid-in Capital: the original value invested by equity holders. Retained Earnings: the accumulated net income less any dividends paid out to the shareholders; the value created to date from an accounting perspective. Other Capital Structure: how the company has chosen to finance itself; specifically includes cash and cash equivalents, the various forms of debt (both current and long term), and equity.",
+    "notes": ""
+  },
+  {
+    "slideId": "s29",
+    "idx": 2,
+    "text": "Minority interest / Noncontrolling Interest: if a company owns more than 50% of a subsidiary, it consolidates the results as if it owned 100%; the claims of shareholders other than the parent company against the net assets and net income of a consolidated subsidiary company that is not wholly-owned are represented on the balance sheet by this category. 29 Selected Accounting Terms – Balance Sheet Book value: the value at which an item is reported in financial statements; synonym for total Shareholders Equity. Paid-in Capital: the original value invested by equity holders.",
+    "notes": ""
+  },
+  {
+    "slideId": "s29",
+    "idx": 3,
+    "text": "Retained Earnings: the accumulated net income less any dividends paid out to the shareholders; the value created to date from an accounting perspective. Capital Structure: how the company has chosen to finance itself; specifically includes cash and cash equivalents, the various forms of debt (both current and long term), and equity.",
+    "notes": ""
+  },
+  {
+    "slideId": "s29",
+    "idx": 4,
+    "text": "Minority interest / Noncontrolling Interest: if a company owns more than 50% of a subsidiary, it consolidates the results as if it owned 100%; the claims of shareholders other than the parent company against the net assets and net income of a consolidated subsidiary company that is not wholly-owned are represented on the balance sheet by this category.",
+    "notes": ""
+  },
+  {
+    "slideId": "s30",
+    "idx": 1,
+    "text": "The objective is to show the sources and uses of cash. Two ways of presenting: Can present as cash equivalent of Income Statement (direct method). Or can present as the connection between the Income Statement and the Balance Sheet (indirect method); this is the more commonly used method. When presented using the indirect method, break down the statement into 3 types of cash flow: Cash Flow from Operating Activities Cash Flow from Investing Activities Cash Flow from Financing Activities.",
+    "notes": ""
+  },
+  {
+    "slideId": "s30",
+    "idx": 2,
+    "text": "Add those 3 categories up to show the total cash flow in the reporting period and how much cash the business has. 30 The Cash Flow Statement When presented using the indirect method, break down the statement into 3 types of cash flow :",
+    "notes": ""
+  },
+  {
+    "slideId": "s31",
+    "idx": 1,
+    "text": "Net Income + Non-cash expenses ± Changes in Working Capital Cash Flow from Operating Activities - Capital Expenditures Cash Flow from Investing Activities + Increase (decrease) in debt + Increase (decrease) in equity - Dividends Cash Flow from Financing Activities Operating + Investing + Financing = Change in Cash 31 Simple Statement of Cash Flows – Indirect",
+    "notes": ""
+  },
+  {
+    "slideId": "s32",
+    "idx": 1,
+    "text": "32 Direct and Indirect Cash Flow Statement Comparison – Supplemental Information",
+    "notes": ""
+  },
+  {
+    "slideId": "s33",
+    "idx": 1,
+    "text": "Revenue is recognized upon control / % of obligation met. Customer prepayment increases cash and creates liability – deposit. Sale generates Accounts Receivable (AR), if not covered by deposit. Customer payment reduces AR and generates cash (30 to 60 days typically after delivery). Cost of Goods Sold is recognized upon revenue recognition. Company spends money to create inventory prior to selling product. AP / liabilities increase as a result of these activities; alternatively, cash flows out of business creating Prepaid Expenses or reducing AP.",
+    "notes": ""
+  },
+  {
+    "slideId": "s33",
+    "idx": 2,
+    "text": "So costs associated with producing inventory are the source of AP, Prepaid Expenses, etc. Shipment reduces inventory, recapturing the costs with a profit margin. Operating Expenses are periodic expenses and are recognized according to usage, but timing issues are similar to those for CGS. 33 Actual Cash Flows versus Accrual Accounting",
+    "notes": ""
+  },
+  {
+    "slideId": "s34",
+    "idx": 1,
+    "text": "Net income + Depreciation + CF: operating activities + CF: investingactivities + CF: financingactivities = Change in cash 34 Major Components of the 3 Statements Revenue Expenses Depreciation Interest Taxes = Net Income - Dividends = Net to Retained Earnings Assets Cash Working capital assets Fixed assets Other assets Balance Sheet Liabilities Working capital liabilities Debt Equity Issued capital Accumulated profits Income statement Cash flow statement + CF: investing activities + CF: financing = Change in cash Net Income Net to Retained Earnings",
+    "notes": ""
+  },
+  {
+    "slideId": "s35",
+    "idx": 1,
+    "text": "The record of how entries to the accounting books are made. They show the movement of cash, recognition of revenue, income and expenses and increase (decrease) of balance sheet items. With accounting software, the specific mechanics may be obscured but these entries have at least two parts for every entry (debits and credits). Having balancing debits and credits keeps the two sides of the balance sheet equal. 35 Journal Entries – Supplemental Information",
+    "notes": ""
+  },
+  {
+    "slideId": "s36",
+    "idx": 1,
+    "text": "36 Shows each year’s numbers: For the Income Statement. As a percent of the year’s revenue. For the Balance Sheet. As a percent of the year’s assets. Allows comparison of margins and asset structure of: The same company across time: easier to see relative performance from year to year and more easily see constituent parts. Companies of different sizes in the same industry. Companies across different industries. Variations in accounting or economies of scale make it less than 100% apples-to-apples comparison. Common-Size Statements",
+    "notes": ""
+  },
+  {
+    "slideId": "s37",
+    "idx": 1,
+    "text": "37 Common-Size Income Statement",
+    "notes": ""
+  },
+  {
+    "slideId": "s38",
+    "idx": 1,
+    "text": "38 Common-Size Balance Sheet",
+    "notes": ""
+  },
+  {
+    "slideId": "s39",
+    "idx": 1,
+    "text": "Please open the file: Day1_Exercise_Balance Sheet Tells a Story. In groups, please complete the exercise. 39 Exercise: Balance Sheet Tells a Story",
+    "notes": ""
+  },
+  {
+    "slideId": "s40",
+    "idx": 1,
+    "text": "Slide 40 We’ll take a closer look at using financial ratios throughout the week when we consider relative valuation and credit modeling. 40 Financial Statement Analysis: Ratios",
+    "notes": ""
+  },
+  {
+    "slideId": "s41",
+    "idx": 1,
+    "text": "41 Module 3 Foundational Finance Topics",
+    "notes": ""
+  },
+  {
+    "slideId": "s42",
+    "idx": 1,
+    "text": "Finance focuses on cash flow first and foremost. From a valuation perspective, finance theory is all about how to accomplish two crucial things: Place a cash value on illiquid assets and liabilities, primarily by looking at future cash flows. Compare a cash value in one time period against a cash value in another time period, adjusting for risk and the time value of money. To make these comparisons, finance theory primarily uses a discount rate to reflect the time value of money as well as risk. We will discuss those terms and that process. 42 Finance and Valuation",
+    "notes": ""
+  },
+  {
+    "slideId": "s43",
+    "idx": 1,
+    "text": "Slide 43 You should prefer money today versus money later because having the money now allows for control over what is done with it. Therefor, to forgo money today, you need to get incremental value in order to be willing to wait. 43 Time Value of Money",
+    "notes": ""
+  },
+  {
+    "slideId": "s44",
+    "idx": 1,
+    "text": "Slide 44 Should someone prefer some value (say $100) in one year with 100% certainty (assuming that certainty was possible) or the same value with 50% certainty? Everyone would choose the 100% chance of $100. Therefore, you need to get paid to take risks. The riskier something is the more you need to get paid or no one would take the incremental risk (all else being equal and ignoring psychological reasons and problems such as those of a gambling addict). 44 Risk drives Returns",
+    "notes": ""
+  },
+  {
+    "slideId": "s45",
+    "idx": 1,
+    "text": "In order to compare across time and risk, financial analysts primarily use a period discount rate (r). The discount rate represents the rate of growth that must occur to maintain value. For debt, think of the discount rate or cost of debt as the interest rate or yield to maturity (although those two can differ, a fact which will be discussed later in class). For equity investors, the discount rate or cost of equity is the return equity holders expect to earn by holding shares in a company; it is the expected return forgone by equity investors in the next best equal risk opportunity.",
+    "notes": ""
+  },
+  {
+    "slideId": "s45",
+    "idx": 2,
+    "text": "The cost of capital for a company represents the return necessary that the company must expect to maintain value / its share price. 45 Discount Rates: Definition",
+    "notes": ""
+  },
+  {
+    "slideId": "s46",
+    "idx": 1,
+    "text": "Slide 46 Setting aside how to calculate that discount rate, the adjustment for time and risk is done by dividing or multiplying by the discount factor (df) raised to the appropriate power. The power is determined by the number of periods for which one is adjusting (time or t): Conceptually, one must understand the reasons for the following: If discounting a future value to today, the value will drop. If going from today to the future, the value will increase. 46 Discount Rates: Adjustment for Time and Risk df t df t",
+    "notes": ""
+  },
+  {
+    "slideId": "s47",
+    "idx": 1,
+    "text": "Slide 47 Comparing the cash flow in the future (FV or future value) to cash value today (PV or present value), in other words bringing the value back (where t is the number of periods discounted): Comparing today to the future (moving into the future): Notice that going back decreases value; bringing forward increases value. 47 Discount Rates: Adjustment for Time and Risk t",
+    "notes": ""
+  },
+  {
+    "slideId": "s48",
+    "idx": 1,
+    "text": "Slide 48 Present Value as a term in finance is often stated in more general mathematical expressions as the sum of discounted cash flows of N periods discounted by the appropriate t periods for each cash flow: The discount rate should represent the appropriate length of time (most often annually); this concept will be discussed in later slides. 48 Discounted Cash Flows: Present Value",
+    "notes": ""
+  },
+  {
+    "slideId": "s49",
+    "idx": 1,
+    "text": "Slide 49 If one has a constant cash flow or payment (PMT) for N periods, it is called an annuity. The Present Value of an Annuity: 49 Discounted Cash Flows: Present Value",
+    "notes": ""
+  },
+  {
+    "slideId": "s50",
+    "idx": 1,
+    "text": "Finding the Future Value of an Annuity is calculated as follows: 50 Discounted Cash Flows: Future Value",
+    "notes": ""
+  },
+  {
+    "slideId": "s51",
+    "idx": 1,
+    "text": "Slide 51 If the cash flow of an annuity would continue into infinity, the mathematical formula from the earlier slide (2 before) simplifies into the following: the present value at time 0 (now) is the cash flow at time 1 into infinity divided by the discount rate r or: If the infinite cash flow is assumed to grow by a fixed amount (g) every period, then the formula above becomes the following: 51 Discounted Cash Flows: Present Value If the infinite cash flow is assumed to grow by a fixed amount (g) every period, then the formula above becomes the following:",
+    "notes": ""
+  },
+  {
+    "slideId": "s52",
+    "idx": 1,
+    "text": "Slide 52 If one assumes that cash flow is the determinate of value, one might also say that the value of a stock should be the value of dividends provided to shareholders (caveat: this concept excludes the capital gains sale of the stock). The infinite growth present value formula when applied to valuing a stock based on dividends is known as Gordon’s Infinite Growth Model: 52 Discounted Cash Flows: Present Value",
+    "notes": ""
+  },
+  {
+    "slideId": "s53",
+    "idx": 1,
+    "text": "Slide 53 Finance theory says that the value of a thing should equal the sum of the present values of its cash flows over all of the periods (from time 1 to time N) less what one needs to pay for it at time 0 (cash flow at time 0 or CF0; this value will be negative). This calculation is known as Net Present Value (NPV).",
+    "notes": ""
+  },
+  {
+    "slideId": "s53",
+    "idx": 2,
+    "text": "53 Discounted Cash Flows: Net Present Value Finance theory says that the value of a thing should equal the sum of the present values of its cash flows over all of the periods (from time 1 to time N) less what one needs to pay for it at time 0 (cash flow at time 0 or CF 0 ; this value will be negative). This calculation is known as Net Present Value (NPV).",
+    "notes": ""
+  },
+  {
+    "slideId": "s54",
+    "idx": 1,
+    "text": "Slide 54 When valuing a company or a series of cash flows that extend beyond what you are willing to project, you must assign a value to those cash flows beyond the projection period. This assigned value beyond the projection period is known as the terminal value (TV) and is discussed by the total number of periods (N). If you adjust the NPV formula for a terminal value, the following holds: When valuing a company, the appropriate cash flows being discounted are called Free Cash Flows (FCF), a term which will be defined and discussed during the class. 54 Terminal Value",
+    "notes": ""
+  },
+  {
+    "slideId": "s55",
+    "idx": 1,
+    "text": "Slide 55 An appropriate discount rate is dependent on the time period between dates. So, if one is discounting one year, one would discount for one year. If one had a one-year bond of $100, paying $10 at the end of the year with a 10% annual discount rate then: But what’s the present value if the life of the bond is only six months? Then, you either adjust the discount rate to be a six-month rate or you adjust the time period.",
+    "notes": ""
+  },
+  {
+    "slideId": "s55",
+    "idx": 2,
+    "text": "Below shows what should be done when adjusting the time period: 55 Discount Rates: Time Periods PV = 110/(1.1)1 = 100 PV = 110/(1.1)1/2 = 104.8809 PV = 110/(1.1) 1 = 100 1/2 = 104.8809",
+    "notes": ""
+  },
+  {
+    "slideId": "s56",
+    "idx": 1,
+    "text": "r6m r1yr How to adjust rates for the appropriate length of time? Below is the equation for adjusting a one-year rate to a six-month rate and then vice versa: If you ran the equation on the previous slide using an adjusted discount rate for a full period, you would get the same result. As a more general set of equations when m is a fraction of time t then: 56 Discount Rates: Time Period Conversion rm rt r 6m 1yr m t",
+    "notes": ""
+  },
+  {
+    "slideId": "s57",
+    "idx": 1,
+    "text": "Slide 57 Discounting allows you to state equivalents across time. So the PV of receiving payments of r every period for N times is the same as receiving (1+r)N once at time N. Compounded Rate 57 Discount Rates: Compounding Discounting allows you to state equivalents across time. So the PV of receiving payments of r every period for N times is the same as receiving (1+r) N once at time N.",
+    "notes": ""
+  },
+  {
+    "slideId": "s58",
+    "idx": 1,
+    "text": "Interest Rates are often stated in a misleading fashion: Rates are often quoted as an annual number but compounded multiple times during the year. For example, a bank might quote you a 12% interest rate, but that rate is compounded monthly; what that means is that a 1% rate is compounded every month. To derive the annual equivalent to a 12% rate compounded monthly, use the formula below where r is the rate and m is the number of periods in which one compounds to get 12.6825%. Compounded Rate (compared to Annualized Rate) 58 Discount Rates: Equivalent Rates",
+    "notes": ""
+  },
+  {
+    "slideId": "s59",
+    "idx": 1,
+    "text": "Reversing the previous formula: an annual rate from a compound rate: The above formula reverses what was done on the previous slide: goes from an annual compounding to whatever period chosen. 59 Discount Rates: Equivalent Rates",
+    "notes": ""
+  },
+  {
+    "slideId": "s60",
+    "idx": 1,
+    "text": "So, when stating a discount rate (or growth or interest rate), be certain: The rate is appropriate to the length of time. So, if each period is 1 year, use a one-year discount rate. If a period is 6 months, each a six-month discount rate. You know the frequency of compounding. An annual rate of 12% paying at the end of the year is different from 12% rate compounding monthly. 60 Discount Rates: Time Periods",
+    "notes": ""
+  },
+  {
+    "slideId": "s61",
+    "idx": 1,
+    "text": "Another method of evaluating or comparing investments is the IRR. IRR is the discount rate whereby NPV = 0. IRR represents the compounded annual return rate (r) that can be earned on invested capital (roughly analogous to the yield to maturity for bonds which we will discuss in class). Often used to compare investments where size differentials or investment characteristics make NPV comparisons difficult. Used frequently in asset management to compare managers or asset classes. 61 Internal Rate of Return (IRR)",
+    "notes": ""
+  },
+  {
+    "slideId": "s62",
+    "idx": 1,
+    "text": "Uneven cash flows can result in multiple solutions: IRR gives no insight into scale: Timing problem: 62 IRR Disadvantages to NPV",
+    "notes": ""
+  },
+  {
+    "slideId": "s63",
+    "idx": 1,
+    "text": "63 Module 4 Financial Modeling Using Excel",
+    "notes": ""
+  },
+  {
+    "slideId": "s64",
+    "idx": 1,
+    "text": "Slide 64 Add-ins provide option commands; originally kept separate when a computer’s processing power was smaller. You must install and activate these add-ins. Go to File>Options>Add-Ins>Go and select Add-Ins. Can also go to the Developer Tab. Typically used add-ins include Analysis ToolPak, Analysis ToolPak – VBA, and Solver. 64 EXCEL Add-Ins – Analysis ToolPak, Solver, ETC. Go to File>Options>Add-Ins>Go and select Add-Ins. Can also go to the Developer Tab. Typically used add-ins include Analysis ToolPak , Analysis – VBA, and Solver. EXCEL Add-Ins – Analysis , Solver, ETC.",
+    "notes": ""
+  },
+  {
+    "slideId": "s65",
+    "idx": 1,
+    "text": "Slide 65 Much of the power of Excel derives from its ability to use the calculations in one cell (location) in another cell’s operations. To create these references: Letters represent the column (horizontal reference) and numbers the row (vertical reference). Need to use “=” sign to start the entry or Excel will interpret the entry as text. Writing “=D10” will give the number or text generated by cell D10. 65 Power of Excel – References",
+    "notes": ""
+  },
+  {
+    "slideId": "s66",
+    "idx": 1,
+    "text": "Slide 66 Because users need the same set of calculations repeatedly, Excel has created “functions” that do the work for you. The format for a function is: Equals sign “=” to let Excel know a function or reference is going to be entered rather than text. Then Function name (such as “SUM”). Then open parentheses “(” to let Excel know the entries of the functions are about to occur. Then commas (“,”) to separate each argument of the function. Then ending the function with a close parentheses “)”.",
+    "notes": ""
+  },
+  {
+    "slideId": "s66",
+    "idx": 2,
+    "text": "Multiple functions can be included in the same cell or layered within one another; Excel keeps everything straight by paying attention to the parentheses. 66 Power of Excel – Functions",
+    "notes": ""
+  },
+  {
+    "slideId": "s67",
+    "idx": 1,
+    "text": "In Excel there are usually multiple methods of accomplishing the same goal. For power users, using the keyboard is generally faster than using the mouse. As such, consider learning as many of the keyboard shortcuts shown on the following pages as possible. There are others but included are some of the more commonly used. An alternative to the shortcut keys is using the “Alt” key and then the appropriate letter combinations (we will discuss in class) 67 Keyboard over Mouse",
+    "notes": ""
+  },
+  {
+    "slideId": "s68",
+    "idx": 1,
+    "text": "68 KEY Strokes for File Commands Action Press Help (need Internet access) F1 Open existing file CTRL O Create new file CTRL N Save file CTRL S Open “Save As” dialog box F12 Close workbook CTRL W or CTRL F4 Quit Excel ALT F4 / ALT Space X Print CTRL P Spellcheck F7 Recalculate formulas / recalculate active worksheet only F9 / SHIFT F9",
+    "notes": ""
+  },
+  {
+    "slideId": "s69",
+    "idx": 1,
+    "text": "69 KEY Strokes for Maneuvering within EXCEL files Action Press Switch to the next workbook window CTRL TAB or CTRL F6 Move between open files / move in reverse order ALT TAB / SHIFT ALT TAB Move between open files in “Flip 3D” or “Task View” setting TAB / SHIFT TAB Switch to the next pane in a split worksheet / move in reverse F6 / SHIFT F6 Switch to the previous workbook window SHIFT CTRL TAB or SHIFT CTRL F6 To minimize a workbook window CTRL F9 To maximize or restore a workbook window CTRL F10 To restore the window size of a workbook window CTRL F5 Turn on and off scroll lock Fn C",
+    "notes": ""
+  },
+  {
+    "slideId": "s70",
+    "idx": 1,
+    "text": "70 KEY Strokes for Movement within EXCEL Action Press Move 1 cell up, down, right or left Arrow keys Move to the end of a series or next series CTRL Arrow keys Move to the top of a spreadsheet / bottom of spreadsheet CTRL Home / CTRL End Move up 1 worksheet in a workbook / move down CTRL PgUp / CTRL PgDn Finishes formula; brings 1 cell down (unless options changed) ENTER Finishes formula; moves 1 cell up SHIFT ENTER Finishes formula; moves 1 cell right / left TAB / SHIFT ENTER Starts new line in the same cell ALT ENTER Gets you into the formula bar for the cell in question.",
+    "notes": ""
+  },
+  {
+    "slideId": "s70",
+    "idx": 2,
+    "text": "F2 Cancels a cell entry no matter what changes have been made ESC Shows the letters to press on the Toolbar to perform an action; the appropriate letter switches Tabs then preforms the action ALT or F10 Opens the “Find” function / “Find and Replace” function CTRL F / CTRL H Go to a precedent reference / dependent reference [ / CTRL ]",
+    "notes": ""
+  },
+  {
+    "slideId": "s71",
+    "idx": 1,
+    "text": "71 KEY Strokes for Highlighting Action Press Highlight cells – start at beginning and hold down SHIFT Arrow keys Lock to highlight a range without holding down SHIFT key F8 then Enter to exit Highlight sheets – next sheet / prior sheet SHIFT PgDn / SHIFT PgUp Select Column CTRL Space Bar Select Row SHIFT Space Bar Select All CTRL SHIFT Space Bar or CTRL A",
+    "notes": ""
+  },
+  {
+    "slideId": "s72",
+    "idx": 1,
+    "text": "72 KEY Strokes for EDIT Commands Action Press Copy the highlighted selection CTRL C Cut the highlighted selection CTRL X Delete cell(s), row(s), or column(s) CTRL - Paste CTRL V Paste Special CTRL ALT V Fill Down CTRL D Fill Right CTRL R Insert cell(s), row(s), or column(s) CTRL + Insert a function SHIFT F3 Insert a new worksheet SHIFT F11 or SHIFT ALT F1 Add or edit cell comments SHIFT F2 while inserting necessary space CTRL + (after cut or copy) Repeat last action, including formatting F4 or CTRL Y or ALT ENTER Undo CTRL Z Cycle between absolute and relative cell addresses F4 (within formula bar)",
+    "notes": ""
+  },
+  {
+    "slideId": "s73",
+    "idx": 1,
+    "text": "73 KEY Strokes for Formatting Action Press Alternate between showing cell values and formulas for worksheet CTRL ` Opens “Format Cells” dialog box CTRL 1 Bold / Remove bold formatting CTRL B / CTRL 2 Italic / Remove italic formatting CTRL I / CTRL 3 Underline / Remove underline formatting CTRL U / CTRL 4 Add or remove Strikethrough formatting CTRL 5 Apply General number format CTRL ~ (tilde) Apply Currency format with 2 decimal places CTRL $ Apply Comma number format CTRL ! Apply Percentage number format % Apply Date format CTRL # Hide Row / Column CTRL 9 / CTRL 10",
+    "notes": ""
+  },
+  {
+    "slideId": "s74",
+    "idx": 1,
+    "text": "Slide 74 A number of functions will be described in the following slides; the title (if appropriate) will give the function name and its structure (arguments). Functions are grouped by usage type. Each of the following functions also has an Excel exercise associated with it. To complete the exercise, fill in the cells highlighted in pale blue. The answers for each cell are given nearby. However, please try to understand and execute the appropriate entry while only using the solution given in order to check your work.",
+    "notes": ""
+  },
+  {
+    "slideId": "s74",
+    "idx": 2,
+    "text": "74 Functions and Exercises Each of the following functions also has an Excel exercise associated with it. To complete the exercise, fill in the cells highlighted in pale blue .",
+    "notes": ""
+  },
+  {
+    "slideId": "s75",
+    "idx": 1,
+    "text": "ThisIsTrue is a condition that is either TRUE or FALSE. DoThis is the value returned if the condition is TRUE. ElseDoThis is the value returned of the condition is FALSE.IF(A1>5, A10, A22)IF(B10<>0,A10/B10,”na”) or you can drop the “<>0”: IF(B10,A10/B10,”na”)IF(StockPrice>$20, “Sell”,”Keep”) You can combine or “nest” IF statements. The limit is 64 levels.IF(StockPrice>$20,”Sell”, IF(StockPrice<$15,”Panic”,”Keep”)) 75 Exercise 1: IF (ThisIsTrue, DoThis, ElseDoThis) ThisIsTrue is a condition that is either TRUE or FALSE. DoThis is the value returned if the condition is TRUE.",
+    "notes": ""
+  },
+  {
+    "slideId": "s75",
+    "idx": 2,
+    "text": "ElseDoThis is the value returned of the condition is FALSE. IF(A1>5, A10, A22) IF(B10<>0,A10/B10,”na”) or you can drop the “<>0”: IF(B10,A10/B10,”na”) IF( StockPrice >$20, “ Sell”,”Keep ”) You can combine or “nest” IF statements. The limit is 64 levels. >$20,”Sell”, IF( <$15,”Panic”,”Keep”)) Exercise 1: IF ( , )",
+    "notes": ""
+  },
+  {
+    "slideId": "s76",
+    "idx": 1,
+    "text": "Boolean version of IF function AND OR MAX and MIN 76 Alternative ways to using IF function",
+    "notes": ""
+  },
+  {
+    "slideId": "s77",
+    "idx": 1,
+    "text": "The IF statement condition is either TRUE or FALSE. Internally in Excel, TRUE=1 and FALSE=0. You can use these independently in a Boolean function: A10*(A1>5) If A1 is over 5, this is the same as A10*1. If A1 is equal to or less than 5, this is the same as A10*0. 77 Boolean functions: TRUE=1, FALSE=0 You can use these independently in a Boolean function: A10*(A1>5) If A1 is over 5, this is the same as A10*1.",
+    "notes": ""
+  },
+  {
+    "slideId": "s78",
+    "idx": 1,
+    "text": "AND can be used to verify all statements are true. Returns TRUE if all statements are true; returns FALSE if any of the statements is false. AND function takes up to 255 statements. Reduces the number of layers of IF statement needed in one formula. Alternative way of writing AND function using the Boolean test: (statement 1) * (statement 2) * (statement 3) * ... If a statement is true, the value of that particular test is TRUE or 1; otherwise, the value is FALSE or 0. 78 AND(statement1,statement2,…) Returns TRUE if all statements are true; returns FALSE if any of the statements is false.",
+    "notes": ""
+  },
+  {
+    "slideId": "s79",
+    "idx": 1,
+    "text": "OR tests if any one of the statements is true. Returns TRUE if one of the statements is true; returns FALSE if none of the statements are true. OR function takes up to 255 statements. Reduces the number of layers of IF statement needed in one formula. Rewriting OR function in Boolean manner: ((statement 1) + (statement 2) + (statement 3) + ...) > 0 If any one of the statements is true, the result of that particular statement is greater than or equal to 1; otherwise, it is 0. 79 Exercise 2: AndOr (statement1,statement2,…) Exercise 2: AndOr (statement1,statement2,…)",
+    "notes": ""
+  },
+  {
+    "slideId": "s80",
+    "idx": 1,
+    "text": "Slide 80 MAX and MIN compares values, which can be a number, a date, a formula or a cell reference containing any of them; limit is 255. MAX and MIN do not treat empty cells as 0, though in some cases you may want to. However, SUM(the empty cell) enables MAX and MIN to recognize empty cells as 0. Or, if possible, putting a 0 in the empty cell solves the problem. Instead of numerous IF statements in one single formula, using MAX and MIN makes a formula more concise, because no IF test is involved.",
+    "notes": ""
+  },
+  {
+    "slideId": "s80",
+    "idx": 2,
+    "text": "MAX and MIN are also used in our models to discover financing surplus (Excess cash, Surplus funds) and financing deficits (Revolver, Funding shortfall, NTF). 80 Exercise 3: MinMax MAX(value1,value2,…) and MIN(value1,value2,…) MAX and MIN compares values, which can be a number, a date, a formula or a cell reference containing any of them; limit is 255. Exercise 3: MinMax MAX(value1,value2,…) and MIN(value1,value2,…)",
+    "notes": ""
+  },
+  {
+    "slideId": "s81",
+    "idx": 1,
+    "text": "The functions below help you with faster formula construction and calculation, more efficient conditional calculation, and better control of interested items in a large spreadsheet. SUM SUMIF and SUMIFS SUMPRODUCT COUNT COUNTA and COUNTBLANK COUNTIF and COUNTIFS 81 Different Ways of Summing and Counting SUMIF and SUMIFS COUNTA COUNTBLANK COUNTIF COUNTIFS",
+    "notes": ""
+  },
+  {
+    "slideId": "s82",
+    "idx": 1,
+    "text": "SUM adds the elements in the brackets. Limit is 255 arguments (in Excel 2003, could only handle 30 arguments). You can subtract in SUM by using the minus sign. SUM(100, -34, -C10) SUM(A1:A10,-SUM(C20:C30)) Advantages over using “+” sign(s): Does not result in #VALUE! even if some values to add are text. Can use multi-cell range (i.e. F23:F30) in a formula. 82 =SUM(element1, element2, …) SUM adds the elements in the brackets. Limit is 255 arguments (in Excel 2003, could only handle 30 arguments). You can subtract in SUM by using the minus sign. SUM(100, -34, -C10) SUM(A1:A10,-SUM(C20:C30))",
+    "notes": ""
+  },
+  {
+    "slideId": "s83",
+    "idx": 1,
+    "text": "SUMIF sums the items in a second range based on items in a first range that meet a condition. 1st example shows the sum of values that meet the condition of ”Healthcare.” The number of cells in the ConditionRange and SumRange must be the same. If ConditionRange and SumRange are the same, the formula can be simplified: SUMIF(ConditionRange, Condition). 2nd example shows sum of deals over 50. Note ”>50” must be in quotes. 83 SUMIF(ConditionRange, Condition, SumRange) SUMIF sums the items in a second range based on items in a first range that meet a condition.",
+    "notes": ""
+  },
+  {
+    "slideId": "s83",
+    "idx": 2,
+    "text": "The number of cells in the ConditionRange and SumRange must be the same. If are the same, the formula can be simplified: SUMIF( , Condition). SUMIF( , Condition, )",
+    "notes": ""
+  },
+  {
+    "slideId": "s84",
+    "idx": 1,
+    "text": "SUMIFS sums the items in a range based on whether items in other ranges meet their respective conditions. Remember that matching text requires quotation marks. Note that unlike SUMIF, the SumRange is the first argument; in SUMIF, the SumRange is the third argument. The limit is 127 range / criteria pairs. All of the arguments must be true; if you want to add items where either or any argument is true, use the OR function. Like the SUMIF function, the SumRange and the CriteriaRange(s) must be the same length.",
+    "notes": ""
+  },
+  {
+    "slideId": "s84",
+    "idx": 2,
+    "text": "84 SUMIFS(SumRange,CriteriaRange1,Criteria 1, CriteriaRange2,Criteria2,…) SUMIFS sums the items in a range based on whether items in other ranges meet their respective conditions. Note that unlike SUMIF, the SumRange is the first argument; in SUMIF, the is the third argument. Like the SUMIF function, the and the CriteriaRange (s) must be the same length.",
+    "notes": ""
+  },
+  {
+    "slideId": "s85",
+    "idx": 1,
+    "text": "Slide 85 SUMPRODUCT multiplies corresponding cells in two or more data ranges, then adds those products. Ranges must have the same dimensions. Limit is 255 arrays. SUMPRODUCT(C2:C6, E2:E6) is the same as C2*E2 + C3*E3 + C4*E4 + C5*E5 + C6*E6 but is shorter and does not result in #VALUE!. Other functions can be included: SUMPRODUCT((C2:C6)^2, E2:E6). 85 SUMPRODUCT(range1,range2,…) SUMPRODUCT multiplies corresponding cells in two or more data ranges, then adds those products. Ranges must have the same dimensions. Limit is 255 arrays.",
+    "notes": ""
+  },
+  {
+    "slideId": "s86",
+    "idx": 1,
+    "text": "Counts how many numeric values in a list. COUNT(C4, C7:C11, “36”, 15, ...) A multi-cell range (i.e. C7:C11) is treated as one item. Numbers, dates, text expression of numbers (i.e. TEXT(87,”0.0”)) and logical tests (i.e. stock price > 0) are counted as numeric values. Empty cells are not counted as numeric values. 86 COUNT(value1,value2,…) COUNT (C4, C7:C11, “36”, 15, ...)",
+    "notes": ""
+  },
+  {
+    "slideId": "s87",
+    "idx": 1,
+    "text": "Slide 87 Counts the number of non-empty cells in a list. For example, you have a list of company names. COUNT function will show 0, while COUNTA will gives you the correct number of companies. COUNTA(C4, C7:C11, ...) Within the function, you can have up to 30 items. Again, a multi-cell range like C7:C11 is treated as one item. As long as something (i.e. formula, number, text) is in a cell, that cell will be counted as a non-empty cell. 87 COUNTA(item1,item2,…) COUNTA (C4, C7:C11, ...)",
+    "notes": ""
+  },
+  {
+    "slideId": "s88",
+    "idx": 1,
+    "text": "COUNTBLANK is almost the opposite of COUNTA. One thing to remember about this function: a blank cell can have a formula in it resulting in ””, while an empty cell must have absolutely nothing in it. Counts the number of blank cells in a list. COUNTBLANK(C4, C7:C11, ...) A cell, with a value of ”” as the result of the formula in it, counts as a blank cell. 88 COUNTBLANK(cell1,cell2,…) COUNTBLANK is almost the opposite of COUNTA.",
+    "notes": ""
+  },
+  {
+    "slideId": "s89",
+    "idx": 1,
+    "text": "Counts the number of cells in a list that meet a specified criterion. Note in the two examples that the condition range is set differently. Limitation: Can’t use multiple criteria. Can only check and count one data range (cannot enter “D5,D7:D68” as the Condition Range). Criterion must be wrapped in quotation marks, unless the criterion is a number or a cell reference. 89 COUNTIF(ConditionRange,Condition) COUNTIF( ConditionRange,Condition )",
+    "notes": ""
+  },
+  {
+    "slideId": "s90",
+    "idx": 1,
+    "text": "COUNTIFS sums the items in a list based on whether items in other ranges meet their respective conditions. Remember that matching text requires quotation marks. The limit is 127 range / criteria pairs. All of the arguments must be true; if you want to add items where either or any argument is true, use the OR function. The CriteriaRange(s) must be the same length. 90 COUNTIFS(CriteriaRange1,Criteria1, CriteriaRange2,Criteria 2,…) COUNTIFS sums the items in a list based on whether items in other ranges meet their respective conditions. The CriteriaRange (s) must be the same length.",
+    "notes": ""
+  },
+  {
+    "slideId": "s91",
+    "idx": 1,
+    "text": "AVERAGE and MEDIAN Different ways of viewing a group of numbers. Number1 and number2 are 1 to 255 numeric arguments for which you want the average. AVERAGE (number1,number2,…) returns the average (arithmetic mean) of the arguments where “number1” and “number2” are 1 to 255 numeric arguments for which you want the average. MEDIAN (number1,number2,…) returns the median, or the number in the middle of a set of given numbers.",
+    "notes": ""
+  },
+  {
+    "slideId": "s91",
+    "idx": 2,
+    "text": "91 Exercise 4: SumCount AVERAGE (number1,number2,…) returns the average (arithmetic mean) of the arguments where “number1” and “number2” are 1 to 255 numeric arguments for which you want the average. MEDIAN (number1,number2,…) returns the median, or the number in the middle of a set of given numbers. Exercise 4: SumCount",
+    "notes": ""
+  },
+  {
+    "slideId": "s92",
+    "idx": 1,
+    "text": "Slide 92 When copying a cell in Excel with a reference, what happens depends on whether you have created absolute or relative references. Mastery of this concept is key to efficient creation of models in Excel. Relative Reference: When copying a cell with “B4” two down and two over, then the new cell will now have “D6”. Absolute References: When copying a cell with dollar signs in front of the column or row, changes are limited. The “$” symbols restrict what happens when copying cells. Anything with that dollar sign in front doesn’t change.",
+    "notes": ""
+  },
+  {
+    "slideId": "s92",
+    "idx": 2,
+    "text": "Copying a cell with “$B$4” in it two down and two over will result in “$B$4”. Copying a cell with “$B4” two down and two over will result in “$B6”. Copying a cell with “B$4” two down and two over will result in “D$4”. 92 Relative and Absolute References When copying a cell in Excel with a reference, what happens depends on whether you have created absolute or relative references. Mastery of this concept is key to efficient creation of models in Excel. Relative Reference: When copying a cell with “B4” two down and two over, then the new cell will now have “D6”.",
+    "notes": ""
+  },
+  {
+    "slideId": "s92",
+    "idx": 3,
+    "text": "Absolute References: When copying a cell with dollar signs in front of the column or row, changes are limited. The “$” symbols restrict what happens when copying cells. Anything with that dollar sign in front doesn’t change.",
+    "notes": ""
+  },
+  {
+    "slideId": "s93",
+    "idx": 1,
+    "text": "Slide 93 A common use of absolute references is the concept of running totals. The combination of SUM, and a mix of absolute cell addresses (i.e. $B$4) and relative cell addresses (i.e. B5) usually solves the problem of having to rewrite sum functions multiple times. You should try to create formulas that you can copy with as few changes as possible. Ready-to-copy formula for multiple rows or columns: the formula above copied to the next row SUM(B$4:B5). If used together with other functions, this solution can avoid tedious, lengthy and non-repeating IF formulas.",
+    "notes": ""
+  },
+  {
+    "slideId": "s93",
+    "idx": 2,
+    "text": "93 Exercise 5: RunningTotalMinMax Exercise 5: RunningTotalMinMax",
+    "notes": ""
+  },
+  {
+    "slideId": "s94",
+    "idx": 1,
+    "text": "Easiest way to control the appearance of a cell is to “format” that cell. While various elements of formatting are generally part of the toolbar at the top, the window at right allows you to perform most of the operations. 94 Controlling Appearance of Numbers and Text",
+    "notes": ""
+  },
+  {
+    "slideId": "s95",
+    "idx": 1,
+    "text": "Slide 95 These functions help you present a spreadsheet, but they change the values in the cell not just the appearance of the value. TEXT CONCATENATE ROUND, ROUNDUP, and ROUNDDOWN CEILING and FLOOR INT TRUNC MOD 95 Controlling Appearance of Numbers and Text",
+    "notes": ""
+  },
+  {
+    "slideId": "s96",
+    "idx": 1,
+    "text": "Slide 96 In ROUND, ROUNDUP, ROUNDDOWN, INT, MOD, and TRUNC functions, in place of explicit numbers, you can also have either a formula resulting in a number or a cell reference containing a number. These functions are different from Excel’s Format>Cells.../Format command. The Format command only changes the appearance of a cell without altering the value of the original number. In contrast, the ROUND, ROUNDUP, ROUNDDOWN, INT, and TRUNC functions not only change the appearance of a number but also result in a different value.",
+    "notes": ""
+  },
+  {
+    "slideId": "s96",
+    "idx": 2,
+    "text": "The consequent calculations are based on altered numbers, instead of original numbers. Therefore, if it is necessary to keep the integrity of the original number, use Excel’s Format command. 96 Notes About Controlling Appearances In ROUND , ROUNDUP ROUNDDOWN INT MOD , and TRUNC functions, in place of explicit numbers, you can also have either a formula resulting in a number or a cell reference containing a number.",
+    "notes": ""
+  },
+  {
+    "slideId": "s97",
+    "idx": 1,
+    "text": "TEXT function enables you to display value in an exact format you want. Value to display can be a number, a formula, or a cell reference. Preferred format has to be written with quotation marks. Often-used formats include: TEXT(37256,”mmm d, yyyy”) returns Dec 31, 2001 TEXT(37256, ”mm/dd/yy”) returns 12/31/01 TEXT(4.487,”0.0x”) returns 4.5x TEXT(0.1025111,”0.00%”) returns 10.25% TEXT (11.998,”$0.00”) returns $12.00 Results of the TEXT function are text strings, not numbers. Sometimes Excel can effectively understand the number anyway but not a good assumption to make.",
+    "notes": ""
+  },
+  {
+    "slideId": "s97",
+    "idx": 2,
+    "text": "97 TEXT(value, ”PreferredFormat”) TEXT function enables you to display value in an exact format you want. TEXT(37256,”mmm d, yyyy ”) returns Dec 31, 2001 TEXT(37256, ”mm/ dd / yy ”) returns 12/31/01 TEXT(value, ” PreferredFormat ”)",
+    "notes": ""
+  },
+  {
+    "slideId": "s98",
+    "idx": 1,
+    "text": "Slide 98 Concatenation allows you to join and customize contents in one cell, especially when you need to set up a label flexible enough to reflect changes you are going to have on a spreadsheet. It has two forms: CONCATENATE function and “&” operation. =CONCATENATE(”Price at ”,TEXT(A2,”m/d/yyyy”),”:”) returns “Price at 3/21/2008:” =”Price at ”&TEXT(A2,”m/d/yyyy”)&”:” also returns “Price at 3/21/2008:” Components of a concatenation can be numbers, formulas, cell references, or text within quotation marks. 98 CONCATENATE It has two forms: function and “ & ” operation.",
+    "notes": ""
+  },
+  {
+    "slideId": "s98",
+    "idx": 2,
+    "text": "=CONCATENATE(”Price at ”,TEXT(A2,”m/d/ yyyy ”),”:”) returns “Price at 3/21/2008:” =”Price at ”&TEXT(A2,”m/d/ ”)&”:” also returns “Price at 3/21/2008:”",
+    "notes": ""
+  },
+  {
+    "slideId": "s99",
+    "idx": 1,
+    "text": "Rounds a number to a specified number of digits. Rounded to the nearest, no direction (away from or toward 0). Number of digits can be positive, 0 or negative. 0: rounded to the nearest whole number. ROUND(0.5,0) = 1.0 ROUND(-121.37,0) = -121.00 positive: rounded to the specified number of decimal points. ROUND(7.51,1) = 7.5 ROUND(-2.732,2) = -2.73 negative: round to the left of the decimal point (-1 for tenth, -2 for hundredth,...) ROUND(88.73,-1) = 90 ROUND(-173.22,-2) = -200 99 ROUND(original number, number of digits)",
+    "notes": ""
+  },
+  {
+    "slideId": "s100",
+    "idx": 1,
+    "text": "Both round a number to a specified number of digits as ROUND does, but with a direction. ROUNDUP forces a number away from 0 to a specified number of digits. ROUNDUP(12.4, 0) = 13.0 ROUNDDOWN forces a number toward 0 to a specified number of digits. ROUNDDOWN(-198.46, 1) = -198.4 ROUNDDOWN(77.82, -1) = 70 ROUND, ROUNDUP and ROUNDDDOWN can help you with certain calculated results, such as number of persons, number of deals, number of products sold.",
+    "notes": ""
+  },
+  {
+    "slideId": "s100",
+    "idx": 2,
+    "text": "100 ROUNDUP(original number, number of digits)ROUNDDOWN(number, number of digits) ROUNDUP forces a number away from 0 to a specified number of digits. ROUNDDOWN forces a number toward 0 to a specified number of digits. ROUNDUP(original number, number of digits) ROUNDDOWN(number, number of digits)",
+    "notes": ""
+  },
+  {
+    "slideId": "s101",
+    "idx": 1,
+    "text": "CEILING pushes a number away from 0 to a specified multiple. FLOOR pushes a number down to a specified multiple; x can be any number but 0. x can be any number. If x is 0, the CEILING and FLOOR functions always result in 0. The original number and the multiple of x must have the same sign (positive or negative). CEILING(16.35, 4) = 20.0 FLOOR(16.35, 4) = 16.0 CEILING(-1.244, -0.01) = -1.25 FLOOR(-1.244, -0.01) = -1.24 101 CEILING(original number, multiple of x)FLOOR(original number, multiple of x) CEILING pushes a number away from 0 to a specified multiple.",
+    "notes": ""
+  },
+  {
+    "slideId": "s101",
+    "idx": 2,
+    "text": "FLOOR pushes a number down to a specified multiple; x can be any number but 0. CEILING(original number, multiple of x) FLOOR(original number, multiple of x)",
+    "notes": ""
+  },
+  {
+    "slideId": "s102",
+    "idx": 1,
+    "text": "INT rounds a number down to the nearest integer (whole number). INT always gives you an integer that is less than or equal to the original number. For example, INT(-101.3) = -102.0 102 INT(original number) INT rounds a number down to the nearest integer (whole number).",
+    "notes": ""
+  },
+  {
+    "slideId": "s103",
+    "idx": 1,
+    "text": "TRUNC truncates or removes the decimal points or fractional part of a number, and results in a whole number. TRUNC is similar to INT. However, the difference occurs when the original number is negative. TRUNC(-101.3) = -101 INT(-101.3) = -102 103 TRUNC(original number) TRUNC truncates or removes the decimal points or fractional part of a number, and results in a whole number.",
+    "notes": ""
+  },
+  {
+    "slideId": "s104",
+    "idx": 1,
+    "text": "MOD(number,divisor) MOD shows the remainder resulting from an operation of division. The result of a MOD function always has the same sign as the divisor. Divisor cannot be 0. We use MOD in our merger models to calendarize the target’s financials to the acquirer’s fiscal year end. 104 Exercise 6: AppearanceCtrl MOD ( number,divisor ) We use MOD in our merger models to calendarize the target’s financials to the acquirer’s fiscal year end. Exercise 6: AppearanceCtrl",
+    "notes": ""
+  },
+  {
+    "slideId": "s105",
+    "idx": 1,
+    "text": "Slide 105 In Excel, dates are numbers that can be used for calculation instead of being used for just labeling. The appearance of, say 12/31/2009, is only a result of cell formatting. Excel assigns a numeric value to each date from 1/1/1900 to 12/31/9999, indicating the number of days between 12/31/1899 and that particular date (Excel sees 1/1/1900 as 1 and 2/1/1900 as 32 and so forth). As a result, Excel needs functions to translate back and forth between Excel’s view of dates and ours.",
+    "notes": ""
+  },
+  {
+    "slideId": "s105",
+    "idx": 2,
+    "text": "YEAR MONTH DAY DATE DAYS360 Worksheets “Dates”, and MktCap and “IntPmt” provide exercise for manipulating Excel dates. Please complete them after reviewing the next 3 slides. 105 Dates Worksheets “Dates”, and MktCap and “ IntPmt ” provide exercise for manipulating Excel dates. Please complete them after reviewing the next 3 slides.",
+    "notes": ""
+  },
+  {
+    "slideId": "s106",
+    "idx": 1,
+    "text": "YEAR calculates the year (1900 to 9999) of a specific date. YEAR(date) MONTH calculates the month (1-12) of a specific date. MONTH(date) DAY calculates the day of a month (1-31) of a specific date. DAY(date) The date can be an explicit date, a formula calculating a date, or a cell reference containing a date. For example, you enter 6/30/2021 in cell D3 YEAR(D3) = 2021 MONTH(D3) = 6 DAY(D3) = 30 106 YEAR, MONTH, and DAY YEAR calculates the year (1900 to 9999) of a specific date. MONTH calculates the month (1-12) of a specific date. DAY calculates the day of a month (1-31) of a specific date.",
+    "notes": ""
+  },
+  {
+    "slideId": "s107",
+    "idx": 1,
+    "text": "DATE calculates the value of a specific date, given year, month and day. If the result of month is greater than 12, the MONTH() automatically adds the part greater than 12 to the next year. If the result of day is greater than the days available in that particular month, the DAY() automatically adds to the next month. DATE(2021,13,32) = 2/1/2021 Some useful date-manipulation functions, such as EOMONTH, are available through the Excel Analysis ToolPak Add-in. However, knowing how to use the DATE function can help you out even if your computer is not equipped with the Add-in.",
+    "notes": ""
+  },
+  {
+    "slideId": "s107",
+    "idx": 2,
+    "text": "107 DATE(YEAR(), MONTH(), DAY()) Some useful date-manipulation functions, such as EOMONTH , are available through the Excel Analysis ToolPak Add-in. However, knowing how to use the DATE function can help you out even if your computer is not equipped with the Add-in.",
+    "notes": ""
+  },
+  {
+    "slideId": "s108",
+    "idx": 1,
+    "text": "DAYS360 calculates the number of days between two given dates, on a 360-day basis. When its result is divided by 360, DAYS360 function is useful for calculating discounted cash flows, estimated quarterly numbers, calendarization, and periodic payments. Both beginning date and ending dates can be date values, formulas calculating dates, or cell references containing dates. DAYS360(6/30/2021, 12/31/2021) = 180, indicating June 30 is the midpoint of the year. Without the help of DAYS360 function, 12/31/2021 - 6/30/2021 = 184, indicating June 30 is before the midpoint of the year.",
+    "notes": ""
+  },
+  {
+    "slideId": "s108",
+    "idx": 2,
+    "text": "Now please complete the worksheets “Dates”, and MktCap and “IntPmt”. 108 DAYS360(beginning date, ending date) When its result is divided by 360, DAYS360 function is useful for calculating discounted cash flows, estimated quarterly numbers, calendarization , and periodic payments. Now please complete the worksheets “Dates”, and MktCap and “ IntPmt ”.",
+    "notes": ""
+  },
+  {
+    "slideId": "s109",
+    "idx": 1,
+    "text": "Exercise 7: Dates Exercise 8: MktCap Exercise 9: IntPmt 109 Exercises 7-9 Exercise 8: MktCap Exercise 9: IntPmt",
+    "notes": ""
+  },
+  {
+    "slideId": "s110",
+    "idx": 1,
+    "text": "The advantage of using error-handling functions: Do not show error values (#REF!, #VALUE!, #NAME?, #DIV/0, etc.) as results of calculation. Keep calculation flow to other worksheets. Make your spreadsheet look better, particularly useful for templates where you don’t always use all of the model. The disadvantage of using error-handling functions: can hide potential problems in the model when changes made. ISERROR ISNUMBER ISTEXT IFERROR . 110 Error Handling",
+    "notes": ""
+  },
+  {
+    "slideId": "s111",
+    "idx": 1,
+    "text": "ISERROR recognizes error values such as #VALUE!, #NUM!, #N/A!, #NAME?, #DIV/0!, #REF! Value to test usually refers to either a cell or a formula. Combining ISERROR with an IF function, you can prevent error values due to invalid calculations from showing up as the result of a formula. Use this in circular references to stop errors from being ”trapped” in the calculation loop. IF(ISERROR(C100),0,C100)C100 is the link in the circular reference for this example. If there is an ERROR, then this cell become 0, effectively ” breaking” the loop.",
+    "notes": ""
+  },
+  {
+    "slideId": "s111",
+    "idx": 2,
+    "text": "111 ISERROR(ValueToTest) ISERROR recognizes error values such as #VALUE!, #NUM!, #N/A!, #NAME?, #DIV/0!, #REF! IF(ISERROR(C100),0,C100) C100 is the link in the circular reference for this example. If there is an ERROR, then this cell become 0, effectively ” breaking” the loop. ISERROR( ValueToTest )",
+    "notes": ""
+  },
+  {
+    "slideId": "s112",
+    "idx": 1,
+    "text": "ISNUMBER checks whether or not a value is numeric and in turn avoids #VALUE as the result of a formula. Value to test usually is either a cell reference or a calculation. ISNUMBER returns TRUE if the tested value is a number or a date. However, if the test value is an empty cell, a result from the TEXT function or a result from a Boolean test (see IF function) it will not be treated as a number. 112 ISNUMBER(ValueToTest) ISNUMBER checks whether or not a value is numeric and in turn avoids ISNUMBER( ValueToTest )",
+    "notes": ""
+  },
+  {
+    "slideId": "s113",
+    "idx": 1,
+    "text": "ISTEXT checks whether or not a value is text. Value to test usually refers to either a cell or a formula. ISTEXT is TRUE if the tested value is text, a number resulting from the TEXT function, or ”” resulting from a formula. However, empty cells or Boolean test results (see IF function) do not count as text. 113 ISTEXT(ValueToTest) ISTEXT checks whether or not a value is text. ISTEXT( ValueToTest )",
+    "notes": ""
+  },
+  {
+    "slideId": "s114",
+    "idx": 1,
+    "text": "IFERROR(ValueToTest, ValueIfError) IFERROR combines the ISERROR and IF functions. IFERROR first checks whether or not a cell has an error similar to ISERROR. When there is an error, the function returns the value or reference given by the second element of the function. Avoids the necessity of using two formulas. 114 Exercise 10: ErrHand IFERROR ( ValueToTest , ValueIfError ) Exercise 10: ErrHand",
+    "notes": ""
+  },
+  {
+    "slideId": "s115",
+    "idx": 1,
+    "text": "Slide 115 Lookup and Reference functions search the value of an interested item among a large amount of data (an Excel database, a table, many years’ financials, etc.). In order to use these functions, you have to know in which item you are interested and where the functions should search. CHOOSE OFFSET INDEX MATCH HLOOKUP and VLOOKUP 115 Lookup and Reference HLOOKUP and VLOOKUP",
+    "notes": ""
+  },
+  {
+    "slideId": "s116",
+    "idx": 1,
+    "text": "CHOOSE picks a value from a list of choices, usually is used in case scenario analyses; limit of 254 cases. The case wanted usually refers to an input cell. A choice can be a number, a date, text, a formula, a cell reference, or a mix. Choices do not have to be in adjacent cells and can even be on different sheets. An alternative to IF function: the case wanted does the IF test and only needs typing once. Limitation: Can’t use multi-cell ranges (i.e. C15:C19). Often used in “switches”.",
+    "notes": ""
+  },
+  {
+    "slideId": "s116",
+    "idx": 2,
+    "text": "116 CHOOSE(the case wanted, case 1, case 2, …) CHOOSE picks a value from a list of choices, usually is used in case scenario analyses; limit of 254 cases.",
+    "notes": ""
+  },
+  {
+    "slideId": "s117",
+    "idx": 1,
+    "text": "INDEX returns the value of a cell, given the target cell’s position within a range The data range is a multi-cell range storing raw data. The row position is a positive number. It tells which row within the data range to look for the target value. It can be omitted if the searched range has only one row. The column position is a positive number. It tells which column within the data range to look for the target value. It can be omitted if the searched range has only one column.",
+    "notes": ""
+  },
+  {
+    "slideId": "s117",
+    "idx": 2,
+    "text": "Since we usually set a single-row or single-column area as the data range, we can use only either of the column position and the row position. 117 INDEX(Range, Row Position, Column Position) INDEX returns the value of a cell, given the target cell’s position within a range",
+    "notes": ""
+  },
+  {
+    "slideId": "s118",
+    "idx": 1,
+    "text": "OFFSET shows the value of a cell, given the relative position from a starting cell. Starting cell is a cell address, specifying where to start searching: the row of starting cell is Row 0, and the column is Column 0. Row difference is an integer, indicating how many rows from the base cell Positive: the target cell is below the base cell. Negative: the target cell is above the base cell. 0: the target cell is in the same row as the base cell. Column difference is an integer, indicating how many columns from the base cell. Positive: the target cell is to the right of the base cell.",
+    "notes": ""
+  },
+  {
+    "slideId": "s118",
+    "idx": 2,
+    "text": "Negative: the target cell is to the left of the base cell. 0: the target cell is in the same column as the base cell. 118 OFFSET(starting cell, row dif., column dif.) OFFSET shows the value of a cell, given the relative position from a starting cell. Starting cell is a cell address, specifying where to start searching: the row of starting cell is Row 0, and the column is Column 0.",
+    "notes": ""
+  },
+  {
+    "slideId": "s119",
+    "idx": 1,
+    "text": "MATCH tells the searched value’s relative position within either a single-row range or a single-column range. The searched value can be a number, text or a cell that contains the searched value. Type: 1 (default): Finds the largest value that is <= searched value. Data Range must be arranged in ascending order. 0: Finds the exact value. Data Range can be in any order. -1: Finds the smallest value that is >= searched value. Data Range must be in descending order. 119 MATCH(searched value, data range, type)",
+    "notes": ""
+  },
+  {
+    "slideId": "s120",
+    "idx": 1,
+    "text": "INDEX and MATCH are usually used together to perform a search. For example, cells B2:B4 have three companies ”AA”, ”BB”, ”CC”, respectively, and cells D2:D4 have corresponding stock prices for them ($20, $14, $18). Get the stock price for company ”CC”: INDEX(D2:D4,MATCH(B4,B2:B4,0)) MATCH finds that “CC” is the third company on the list INDEX returns the third stock price ($18) from the Stock Price column. 120 Use INDEX and MATCH together INDEX and MATCH are usually used together to perform a search.",
+    "notes": ""
+  },
+  {
+    "slideId": "s121",
+    "idx": 1,
+    "text": "Both functions work in the same way as the combination of INDEX and MATCH does. HLOOKUP(searched value, data range, result row, type). The searched value has to be in the top row of the data. The result row contains the value you intend to get. VLOOKUP(searched value, data range, result column, type). The searched value has to be in the left-most column of the data. The result column has the value you want to return. Type: FALSE: Finds the exact match of the searched value. You must specify FALSE in the formula to perform an exact search.",
+    "notes": ""
+  },
+  {
+    "slideId": "s121",
+    "idx": 2,
+    "text": "TRUE (default): Finds an approximate match (largest value that is <= searched value), and the left-most column must be in ascending order for VLOOKUP. Slow calculation since both functions scan the entire data area. 121 HLOOKUP and VLOOKUP HLOOKUP (searched value, data range, result row, type). VLOOKUP (searched value, data range, result column, type).",
+    "notes": ""
+  },
+  {
+    "slideId": "s122",
+    "idx": 1,
+    "text": "If the searched value appears more than once in the: data range when MATCH is used. top row when HLOOKUP is used. left-most column when VLOOKUP is used. only the first one found can be returned. The complete OFFSET formula is: OFFSET(base cell, rows down, columns right, # of rows, # of columns). the complete form of OFFSET gathers a collection of values. # of rows (optional) specifies how many rows in the collection of values. # of columns (optional) specifies how many columns in the collection has to be used with other functions, i.e. SUM, AVERAGE. rarely used.",
+    "notes": ""
+  },
+  {
+    "slideId": "s122",
+    "idx": 2,
+    "text": "122 Notes About Lookup and Reference Functions",
+    "notes": ""
+  },
+  {
+    "slideId": "s123",
+    "idx": 1,
+    "text": "Exercise 11: ChooseIndexOffset Exercise 12: MatchLookup Exercise 13: FundsReturn 123 Exercises 11-13 Exercise 11: ChooseIndexOffset Exercise 12: MatchLookup Exercise 13: FundsReturn",
+    "notes": ""
+  },
+  {
+    "slideId": "s124",
+    "idx": 1,
+    "text": "NPV XNPV IRR XIRR Complete and fully understand worksheet “NpvIrr” after reviewing the next 4 slides. 124 Discounting Cash Flows in even and uneven periods Complete and fully understand worksheet “ NpvIrr ” after reviewing the next 4 slides.",
+    "notes": ""
+  },
+  {
+    "slideId": "s125",
+    "idx": 1,
+    "text": "Calculates the Net Present Value of a series of periodic future cash flows, based on a given discount rate. The first future cash flow always occurs at the end of the first period in the NPV function, so the initial investment made at the beginning period should not be included in the NPV function and should be added outside of the NPV function. Same time intervals between future cash flows. For non-annual cash flows, discount rate should not be annual rate. Future cash flows always occur at the end of periods.",
+    "notes": ""
+  },
+  {
+    "slideId": "s125",
+    "idx": 2,
+    "text": "Future cash flows can be specified either in a multi-cell range (C8:H8) or separated by comma(s) (C8, D8, E8, F11, G36, ...); limit of 254 arguments. 125 NPV(discount rate, future cash flow 1, cf 2, ...) NPV(discount rate, future cash flow 1, cf 2, ...)",
+    "notes": ""
+  },
+  {
+    "slideId": "s126",
+    "idx": 1,
+    "text": "Calculates the Net Present Value of a series of cash flows occurring on specified dates, based on a given discount rate. Cash flows are discounted on a 365-day basis. Discount rate is an annual rate. Each date corresponds to a cash flow. No restriction on time intervals between cash flows. Range of cash flows and range of dates must be multi-cell ranges (C3:F3). The net present value is as of the date of the first cash flow, so initial investment should be included; the first date is the date on which the initial investment has been made (time 0).",
+    "notes": ""
+  },
+  {
+    "slideId": "s126",
+    "idx": 2,
+    "text": "To use XNPV, you must have the Analysis ToolPak Add-in installed on your computer. 126 XNPV(discount rate, Cash flows, dates) To use XNPV, you must have the Analysis ToolPak Add-in installed on your computer.",
+    "notes": ""
+  },
+  {
+    "slideId": "s127",
+    "idx": 1,
+    "text": "Calculates the Internal Rate of Return for a series of periodic cash flows. The first cash flow occurs at the beginning of the first period. There must be at least one negative cash flow AND one positive cash flow. Sometimes, the first cash flow being 0 results in #NUM!. Guess is optional. Starting with guess, IRR iterates till it is accurate within 0.0001 percent of the guess. If IRR gives the #NUM! error value, or if the result is not close to what you expected, try again with a different value for guess. IRR and XIRR (the next function) are not always correct because of multiple solutions.",
+    "notes": ""
+  },
+  {
+    "slideId": "s127",
+    "idx": 2,
+    "text": "To check if the answer is correct, you can plug the calculated IRR back in the NPV calculation to see if NPV is 0. 127 IRR(range of cash flows, guess) The first cash flow occurs at the beginning of the first period. There must be at least one negative cash flow AND one positive cash flow. Sometimes, the first cash flow being 0 results in #NUM!.",
+    "notes": ""
+  },
+  {
+    "slideId": "s128",
+    "idx": 1,
+    "text": "Slide 128 Calculates the Internal Rate of Return for a series of cash flows that are not necessarily periodic. There must be at least one negative cash flow AND one positive cash flow. XIRR is calculated on a 365-day basis, meaning that the result of IRR calculation for the same cash flow stream will be higher than the result of XIRR calculation. The XIRR calculated is as of the date of the first cash flow, and each date must be corresponding to a cash flow. Guess is optional. Starting with guess, IRR iterates till it is accurate within 0.0001 percent of the guess.",
+    "notes": ""
+  },
+  {
+    "slideId": "s128",
+    "idx": 2,
+    "text": "To use XIRR, you must have the Analysis ToolPak Add-in installed on your computer. 128 XIRR(cash flows, dates, guess) To use XIRR, you must have the Analysis ToolPak Add-in installed on your computer.",
+    "notes": ""
+  },
+  {
+    "slideId": "s129",
+    "idx": 1,
+    "text": "This is the final exercise for Day 1! Tomorrow we’ll finish up with a few more EXCEL exercises involving: Sensitivity Analysis Complex Calculations More Formatting Introduction to Macros and How to Deal with Circular References 129 Exercise 14: NpvIrr Exercise 14: NpvIrr",
+    "notes": ""
+  }
+]

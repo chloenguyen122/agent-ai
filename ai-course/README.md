@@ -1,0 +1,1 @@
+# AI Course Template\nSee .env.example and README in previous cell.\n
